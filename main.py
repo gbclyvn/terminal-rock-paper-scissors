@@ -4,9 +4,8 @@ data = ('rock', 'paper', 'scissors')
 memorynum = id(object())
 randm = memorynum % len(data)
 correct = data[randm]
-print(correct)
-answer = input("What is your answer?").lower()
 
+answer = input("What is your answer? ").lower()
 
 if correct == 'rock' and answer == 'paper':
     print('You Win!')
